@@ -37,5 +37,4 @@ To help a business understand its revenue, see how customers buy and find opport
 ### Dashboard View 2
 ![Dashboard View 2](dashboard-2.png)
 
-## 💡 Key Insights
-_Add 2–3 findings from your dashboard here._
+
