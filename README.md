@@ -30,11 +30,12 @@ To help a business understand its revenue, see how customers buy and find opport
 - Power BI
 
 ## 📷 Dashboard Preview
+
 ### Dashboard View 1
-![Dashboard View 1](images/dashboard-1.png)
+![Dashboard View 1](dashboard-1.png)
 
 ### Dashboard View 2
-![Dashboard View 2](images/dashboard-2.png)
+![Dashboard View 2](dashboard-2.png)
 
 ## 💡 Key Insights
 _Add 2–3 findings from your dashboard here._
